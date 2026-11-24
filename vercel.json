@@ -88,6 +88,10 @@
       "destination": "/deer-valley/index.html"
     },
     {
+      "source": "/alta",
+      "destination": "/alta/index.html"
+    },
+    {
       "source": "/jackson-hole",
       "destination": "/jackson-hole/index.html"
     },

@@ -54,8 +54,13 @@
 - Added to vercel.json rewrites (after /jim-thorpe), sitemap.xml (lastmod 2026-11-19, after Jim Thorpe; Poconos and Jim Thorpe lastmod bumped), new West Virginia section on /ski-towns (after Washington), and linked from the Poconos and Jim Thorpe "More ski towns" grids.
 - Town picker already had Snowshoe; no index.html/gallery.html changes.
 
+## 2026-11-24 — Alta town page (third Utah page)
+- New page /alta (alta/index.html), built from the deer-valley template: title "Alta Shirts, Hoodies & Custom Alta UT Ski Apparel", meta description (mentions Little Cottonwood Canyon and Snowbird), canonical, og tags, FAQPage (5 Qs, incl. Snowbird/Little Cottonwood/Albion Basin custom text and $6.95 flat shipping) + BreadcrumbList JSON-LD, local copy (top of Little Cottonwood Canyon in the Wasatch near Salt Lake City, 1800s silver mining camp, ski area since the late 1930s, Alta Lodge/Rustler Lodge/Alta Peruvian/Goldminer's Daughter, 500+ inch winters, skiers only, High Rustler under Mount Baldy, Devil's Castle and Albion Basin, canyon road closures/stay-inside during avalanche work, Snowbird tram to Hidden Peak and Mineral Basin connection on the Alta Snowbird ticket, Brighton/Solitude in Big Cottonwood), skier-only designs 2/23/6/8/31/24, links to Park City, Deer Valley, Jackson Hole, Sun Valley, Big Sky, Telluride.
+- Added to vercel.json rewrites (after /deer-valley), sitemap.xml (lastmod 2026-11-24, after Deer Valley; Park City and Deer Valley lastmod bumped), /ski-towns Utah grid (after Deer Valley), and linked from the Park City and Deer Valley "More ski towns" grids.
+- Town picker already had Alta; no index.html/gallery.html changes.
+
 ## Next ideas
-- New town pages: Ketchum, Alta/Snowbird, Solitude/Brighton, Teton Village, South Lake Tahoe, Olympic Valley, Bend, Mount Hood, Red River, Stratton, Sugarbush/Waitsfield, Bretton Woods, Lincoln NH, Hunter NY, Windham NY, Ellicottville, Camelback/Tannersville, Seven Springs/Champion, Davis WV (Canaan Valley/Timberline), Boone/Banner Elk, Boyne, Lutsen.
+- New town pages: Ketchum, Snowbird (cross-link with Alta), Solitude/Brighton, Teton Village, South Lake Tahoe, Olympic Valley, Bend, Mount Hood, Red River, Stratton, Sugarbush/Waitsfield, Bretton Woods, Lincoln NH, Hunter NY, Windham NY, Ellicottville, Camelback/Tannersville, Seven Springs/Champion, Davis WV (Canaan Valley/Timberline), Boone/Banner Elk, Boyne, Lutsen.
 - State hub pages (/colorado-ski-towns, /vermont-ski-towns, /utah-ski-towns) linking the town pages.
 - Homepage already has OnlineStore schema (done at launch); could add Product/Offer schema on product landing pages later.
 - products.html meta/og/twitter descriptions still list tanks; needs owner (file off-limits to the SEO task).
