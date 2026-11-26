@@ -144,6 +144,10 @@
       "destination": "/ludlow/index.html"
     },
     {
+      "source": "/stratton",
+      "destination": "/stratton/index.html"
+    },
+    {
       "source": "/north-conway",
       "destination": "/north-conway/index.html"
     },
