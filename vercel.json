@@ -152,6 +152,10 @@
       "destination": "/north-conway/index.html"
     },
     {
+      "source": "/hunter",
+      "destination": "/hunter/index.html"
+    },
+    {
       "source": "/lake-placid",
       "destination": "/lake-placid/index.html"
     },

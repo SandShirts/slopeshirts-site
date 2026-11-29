@@ -64,8 +64,13 @@
 - Added to vercel.json rewrites (after /ludlow), sitemap.xml (lastmod 2026-11-26, after Ludlow; Killington, Ludlow and /ski-towns lastmod bumped), /ski-towns Vermont grid (after Ludlow), and linked from the Ludlow and Killington "More ski towns" grids.
 - Town picker already had Stratton; no index.html/gallery.html changes.
 
+## 2026-11-29 — Hunter town page (second New York page)
+- New page /hunter (hunter/index.html), built from the stratton template: title "Hunter Shirts, Hoodies & Custom Hunter NY Ski Apparel", meta description (mentions Hunter Mountain and the Catskills), canonical, og tags, FAQPage (5 Qs, incl. Hunter Mountain/Tannersville/Catskills custom text and $6.95 flat shipping) + BreadcrumbList JSON-LD, local copy (Greene County in the northern Catskills on Route 23A, Hunter Mountain second-highest Catskills peak, ~2.5 hr drive from NYC, early large-scale snowmaking in the East, Vail Resorts/Epic Pass, Main Street and neighboring Tannersville, Kaaterskill Falls two-tier falls that freeze in winter and Thomas Cole/Hudson River School, highest fire tower in New York on the summit, Windham Mountain a short drive north), designs 3/2/18/8/23/14, links to Lake Placid, Stratton, Ludlow, Killington, Poconos, Jim Thorpe.
+- Added to vercel.json rewrites (before /lake-placid), sitemap.xml (lastmod 2026-11-29, after Lake Placid; Lake Placid, Stratton and /ski-towns lastmod bumped), /ski-towns New York grid (after Lake Placid), and linked from the Lake Placid (first) and Stratton "More ski towns" grids.
+- Town picker already had Hunter; no index.html/gallery.html changes.
+
 ## Next ideas
-- New town pages: Ketchum, Snowbird (cross-link with Alta), Solitude/Brighton, Teton Village, South Lake Tahoe, Olympic Valley, Bend, Mount Hood, Red River, Sugarbush/Waitsfield, Bretton Woods, Lincoln NH, Hunter NY, Windham NY, Ellicottville, Camelback/Tannersville, Seven Springs/Champion, Davis WV (Canaan Valley/Timberline), Boone/Banner Elk, Boyne, Lutsen.
+- New town pages: Ketchum, Snowbird (cross-link with Alta), Solitude/Brighton, Teton Village, South Lake Tahoe, Olympic Valley, Bend, Mount Hood, Red River, Sugarbush/Waitsfield, Bretton Woods, Lincoln NH, Windham NY (cross-link with Hunter), Ellicottville, Camelback/Tannersville, Seven Springs/Champion, Davis WV (Canaan Valley/Timberline), Boone/Banner Elk, Boyne, Lutsen.
 - State hub pages (/colorado-ski-towns, /vermont-ski-towns, /utah-ski-towns) linking the town pages.
 - Homepage already has OnlineStore schema (done at launch); could add Product/Offer schema on product landing pages later.
 - products.html meta/og/twitter descriptions still list tanks; needs owner (file off-limits to the SEO task).
@@ -78,3 +83,4 @@
 - Vermont now has 4 pages (Stowe, Killington, Ludlow, Stratton); Sugarbush/Waitsfield, Manchester (cross-link with Stratton), West Dover (Mount Snow), Jay next. Original Stowe/Killington pages have thin one-line local copy; worth expanding with real local detail.
 - Park City page FAQ still lacks the $6.95 flat shipping line (newer pages have it); could add to original 25 pages.
 - Mid-Atlantic/Southeast cluster now Poconos, Jim Thorpe, Snowshoe; Davis WV, Seven Springs/Champion PA, Wintergreen VA and Boone/Banner Elk NC would round it out and cross-link with Snowshoe.
+- New York now has 2 pages (Lake Placid, Hunter); Windham, Ellicottville, North Creek (Gore) and Saranac Lake would build out the state. Lake Placid page local copy could be expanded too.
