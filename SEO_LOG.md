@@ -69,8 +69,13 @@
 - Added to vercel.json rewrites (before /lake-placid), sitemap.xml (lastmod 2026-11-29, after Lake Placid; Lake Placid, Stratton and /ski-towns lastmod bumped), /ski-towns New York grid (after Lake Placid), and linked from the Lake Placid (first) and Stratton "More ski towns" grids.
 - Town picker already had Hunter; no index.html/gallery.html changes.
 
+## 2026-12-01 — Windham town page (third New York page)
+- New page /windham (windham/index.html), built from the hunter template: title "Windham Shirts, Hoodies & Custom Windham NY Ski Apparel", meta description (mentions Windham Mountain and the northern Catskills), canonical, og tags, FAQPage (5 Qs, incl. Windham Mountain/Greene County/Catskills custom text and $6.95 flat shipping) + BreadcrumbList JSON-LD, local copy (Route 23 in Greene County, Batavia Kill valley, ski area opened 1960 as Cave Mountain, family cruisers and snowmaking, ~2.5 hr from NYC, Main Street and the Windham Path, Blackhead Range and Windham High Peak on the Escarpment Trail, Hunter ~20 min away, Kaaterskill Falls beyond), designs 2/3/8/17/10/21, links to Hunter, Lake Placid, Stratton, Ludlow, Killington, Poconos.
+- Added to vercel.json rewrites (before /lake-placid), sitemap.xml (lastmod 2026-12-01, after Hunter; Hunter and /ski-towns lastmod bumped), /ski-towns New York grid (after Hunter), and linked first in the Hunter "More ski towns" grid.
+- Town picker already had Windham; no index.html/gallery.html changes.
+
 ## Next ideas
-- New town pages: Ketchum, Snowbird (cross-link with Alta), Solitude/Brighton, Teton Village, South Lake Tahoe, Olympic Valley, Bend, Mount Hood, Red River, Sugarbush/Waitsfield, Bretton Woods, Lincoln NH, Windham NY (cross-link with Hunter), Ellicottville, Camelback/Tannersville, Seven Springs/Champion, Davis WV (Canaan Valley/Timberline), Boone/Banner Elk, Boyne, Lutsen.
+- New town pages: Ketchum, Snowbird (cross-link with Alta), Solitude/Brighton, Teton Village, South Lake Tahoe, Olympic Valley, Bend, Mount Hood, Red River, Sugarbush/Waitsfield, Bretton Woods, Lincoln NH, Ellicottville, Camelback/Tannersville, Seven Springs/Champion, Davis WV (Canaan Valley/Timberline), Boone/Banner Elk, Boyne, Lutsen.
 - State hub pages (/colorado-ski-towns, /vermont-ski-towns, /utah-ski-towns) linking the town pages.
 - Homepage already has OnlineStore schema (done at launch); could add Product/Offer schema on product landing pages later.
 - products.html meta/og/twitter descriptions still list tanks; needs owner (file off-limits to the SEO task).
@@ -83,4 +88,4 @@
 - Vermont now has 4 pages (Stowe, Killington, Ludlow, Stratton); Sugarbush/Waitsfield, Manchester (cross-link with Stratton), West Dover (Mount Snow), Jay next. Original Stowe/Killington pages have thin one-line local copy; worth expanding with real local detail.
 - Park City page FAQ still lacks the $6.95 flat shipping line (newer pages have it); could add to original 25 pages.
 - Mid-Atlantic/Southeast cluster now Poconos, Jim Thorpe, Snowshoe; Davis WV, Seven Springs/Champion PA, Wintergreen VA and Boone/Banner Elk NC would round it out and cross-link with Snowshoe.
-- New York now has 2 pages (Lake Placid, Hunter); Windham, Ellicottville, North Creek (Gore) and Saranac Lake would build out the state. Lake Placid page local copy could be expanded too.
+- New York now has 3 pages (Lake Placid, Hunter, Windham); Ellicottville, North Creek (Gore) and Saranac Lake would build out the state. Lake Placid page local copy could be expanded too.

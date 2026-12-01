@@ -156,6 +156,10 @@
       "destination": "/hunter/index.html"
     },
     {
+      "source": "/windham",
+      "destination": "/windham/index.html"
+    },
+    {
       "source": "/lake-placid",
       "destination": "/lake-placid/index.html"
     },
