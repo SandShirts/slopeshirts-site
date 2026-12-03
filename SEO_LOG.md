@@ -74,8 +74,14 @@
 - Added to vercel.json rewrites (before /lake-placid), sitemap.xml (lastmod 2026-12-01, after Hunter; Hunter and /ski-towns lastmod bumped), /ski-towns New York grid (after Hunter), and linked first in the Hunter "More ski towns" grid.
 - Town picker already had Windham; no index.html/gallery.html changes.
 
+## 2026-12-03 — Bretton Woods town page (second New Hampshire page) + Windham copy fix
+- New page /bretton-woods (bretton-woods/index.html), built from the windham template: title "Bretton Woods Shirts, Hoodies & Custom Bretton Woods NH Ski Apparel", meta description (mentions Mount Washington and the White Mountains), canonical, og tags, FAQPage (5 Qs, incl. Mount Washington/Crawford Notch/White Mountains custom text and $6.95 flat shipping) + BreadcrumbList JSON-LD, local copy (Route 302 in the town of Carroll, Presidential Range, Omni Mount Washington Hotel opened 1902 and the 1944 Bretton Woods conference/IMF/World Bank, largest ski area in NH on Mount Rosebrook and West Mountain, Bretton Woods Nordic Center, Mount Washington Cog Railway winter runs, Crawford Notch State Park and Arethusa Falls ice climbing, North Conway under an hour away), designs 2/32/23/8/7/18, links to North Conway, Stowe, Killington, Ludlow, Stratton, Lake Placid.
+- Added to vercel.json rewrites (after /north-conway), sitemap.xml (lastmod 2026-12-03, after North Conway; North Conway, Windham and /ski-towns lastmod bumped), /ski-towns New Hampshire grid (after North Conway), and linked first in the North Conway "More ski towns" grid.
+- Fixed a copy error on /windham: "Windham Mountain is about twenty minutes away for a second Catskills ski day" now reads "Hunter Mountain is about twenty minutes away...".
+- Town picker already had Bretton Woods; no index.html/gallery.html changes.
+
 ## Next ideas
-- New town pages: Ketchum, Snowbird (cross-link with Alta), Solitude/Brighton, Teton Village, South Lake Tahoe, Olympic Valley, Bend, Mount Hood, Red River, Sugarbush/Waitsfield, Bretton Woods, Lincoln NH, Ellicottville, Camelback/Tannersville, Seven Springs/Champion, Davis WV (Canaan Valley/Timberline), Boone/Banner Elk, Boyne, Lutsen.
+- New town pages: Ketchum, Snowbird (cross-link with Alta), Solitude/Brighton, Teton Village, South Lake Tahoe, Olympic Valley, Bend, Mount Hood, Red River, Sugarbush/Waitsfield, Lincoln NH, Waterville Valley, Jackson NH (cross-link with Bretton Woods/North Conway), Ellicottville, Camelback/Tannersville, Seven Springs/Champion, Davis WV (Canaan Valley/Timberline), Boone/Banner Elk, Boyne, Lutsen.
 - State hub pages (/colorado-ski-towns, /vermont-ski-towns, /utah-ski-towns) linking the town pages.
 - Homepage already has OnlineStore schema (done at launch); could add Product/Offer schema on product landing pages later.
 - products.html meta/og/twitter descriptions still list tanks; needs owner (file off-limits to the SEO task).
@@ -89,3 +95,4 @@
 - Park City page FAQ still lacks the $6.95 flat shipping line (newer pages have it); could add to original 25 pages.
 - Mid-Atlantic/Southeast cluster now Poconos, Jim Thorpe, Snowshoe; Davis WV, Seven Springs/Champion PA, Wintergreen VA and Boone/Banner Elk NC would round it out and cross-link with Snowshoe.
 - New York now has 3 pages (Lake Placid, Hunter, Windham); Ellicottville, North Creek (Gore) and Saranac Lake would build out the state. Lake Placid page local copy could be expanded too.
+- New Hampshire now has 2 pages (North Conway, Bretton Woods); Lincoln (Loon), Franconia (Cannon), Waterville Valley and Jackson would build out the White Mountains cluster. Original North Conway page local copy could be expanded.

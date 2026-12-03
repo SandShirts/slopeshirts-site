@@ -152,6 +152,10 @@
       "destination": "/north-conway/index.html"
     },
     {
+      "source": "/bretton-woods",
+      "destination": "/bretton-woods/index.html"
+    },
+    {
       "source": "/hunter",
       "destination": "/hunter/index.html"
     },
