@@ -156,6 +156,10 @@
       "destination": "/bretton-woods/index.html"
     },
     {
+      "source": "/lincoln",
+      "destination": "/lincoln/index.html"
+    },
+    {
       "source": "/hunter",
       "destination": "/hunter/index.html"
     },
