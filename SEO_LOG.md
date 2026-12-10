@@ -85,8 +85,13 @@
 - Added to vercel.json rewrites (after /bretton-woods), sitemap.xml (lastmod 2026-12-08, after Bretton Woods; North Conway, Bretton Woods and /ski-towns lastmod bumped), /ski-towns New Hampshire grid (after Bretton Woods), and linked from the North Conway (second) and Bretton Woods (second) "More ski towns" grids.
 - Town picker already had Lincoln; no index.html/gallery.html changes.
 
+## 2026-12-10 — Franconia (Cannon Mountain) town page (fourth New Hampshire page)
+- New page /franconia (franconia/index.html), built from the lincoln template: title "Franconia Shirts, Hoodies & Custom Franconia NH Ski Apparel", meta description (mentions Cannon Mountain and Franconia Notch), canonical, og tags, FAQPage (5 Qs, incl. Cannon Mountain/Franconia Notch/White Mountains custom text and $6.95 flat shipping) + BreadcrumbList JSON-LD, local copy (village on the Gale River at the north end of Franconia Notch between the Kinsman Range and Franconia Ridge, Mount Lafayette/Mount Lincoln, state-owned Cannon Mountain, aerial tramway from the Echo Lake base and North America's first passenger aerial tramway in 1938, steep narrow old-school trails, Mittersill, New England Ski Museum, Old Man of the Mountain above Profile Lake (fell 2003), Robert Frost Place, Peckett's on Sugar Hill ski school 1929, Lincoln/Loon south and Bretton Woods east), designs 2/1/23/8/24/32, links to Lincoln, Bretton Woods, North Conway, Stowe, Killington, Lake Placid.
+- Added to vercel.json rewrites (after /lincoln), sitemap.xml (lastmod 2026-12-10, after Lincoln; Lincoln, Bretton Woods and /ski-towns lastmod bumped), /ski-towns New Hampshire grid (after Lincoln), and linked first in the Lincoln and third in the Bretton Woods "More ski towns" grids.
+- Town picker already had Franconia; no index.html/gallery.html changes.
+
 ## Next ideas
-- New town pages: Ketchum, Snowbird (cross-link with Alta), Solitude/Brighton, Teton Village, South Lake Tahoe, Olympic Valley, Bend, Mount Hood, Red River, Sugarbush/Waitsfield, Waterville Valley, Franconia (Cannon; cross-link with Lincoln), Jackson NH (cross-link with Bretton Woods/North Conway), Ellicottville, Camelback/Tannersville, Seven Springs/Champion, Davis WV (Canaan Valley/Timberline), Boone/Banner Elk, Boyne, Lutsen.
+- New town pages: Ketchum, Snowbird (cross-link with Alta), Solitude/Brighton, Teton Village, South Lake Tahoe, Olympic Valley, Bend, Mount Hood, Red River, Sugarbush/Waitsfield, Waterville Valley, Jackson NH (cross-link with Bretton Woods/North Conway), Ellicottville, Camelback/Tannersville, Seven Springs/Champion, Davis WV (Canaan Valley/Timberline), Boone/Banner Elk, Boyne, Lutsen.
 - State hub pages (/colorado-ski-towns, /vermont-ski-towns, /utah-ski-towns) linking the town pages.
 - Homepage already has OnlineStore schema (done at launch); could add Product/Offer schema on product landing pages later.
 - products.html meta/og/twitter descriptions still list tanks; needs owner (file off-limits to the SEO task).
@@ -100,4 +105,4 @@
 - Park City page FAQ still lacks the $6.95 flat shipping line (newer pages have it); could add to original 25 pages.
 - Mid-Atlantic/Southeast cluster now Poconos, Jim Thorpe, Snowshoe; Davis WV, Seven Springs/Champion PA, Wintergreen VA and Boone/Banner Elk NC would round it out and cross-link with Snowshoe.
 - New York now has 3 pages (Lake Placid, Hunter, Windham); Ellicottville, North Creek (Gore) and Saranac Lake would build out the state. Lake Placid page local copy could be expanded too.
-- New Hampshire now has 3 pages (North Conway, Bretton Woods, Lincoln); Franconia (Cannon), Waterville Valley and Jackson would complete the White Mountains cluster and cross-link with Lincoln. Original North Conway page local copy could be expanded.
+- New Hampshire now has 4 pages (North Conway, Bretton Woods, Lincoln, Franconia); Waterville Valley and Jackson (cross-link with North Conway/Bretton Woods) would complete the White Mountains cluster. Original North Conway page local copy could be expanded.

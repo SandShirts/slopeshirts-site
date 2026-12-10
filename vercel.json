@@ -160,6 +160,10 @@
       "destination": "/lincoln/index.html"
     },
     {
+      "source": "/franconia",
+      "destination": "/franconia/index.html"
+    },
+    {
       "source": "/hunter",
       "destination": "/hunter/index.html"
     },
