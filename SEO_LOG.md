@@ -90,8 +90,13 @@
 - Added to vercel.json rewrites (after /lincoln), sitemap.xml (lastmod 2026-12-10, after Lincoln; Lincoln, Bretton Woods and /ski-towns lastmod bumped), /ski-towns New Hampshire grid (after Lincoln), and linked first in the Lincoln and third in the Bretton Woods "More ski towns" grids.
 - Town picker already had Franconia; no index.html/gallery.html changes.
 
+## 2026-12-15 — Bend town page (first Oregon page)
+- New page /bend (bend/index.html), built from the franconia template: title "Bend Shirts, Hoodies & Custom Bend OR Ski Apparel", meta description (mentions Mt. Bachelor and the Central Oregon Cascades), canonical, og tags, FAQPage (5 Qs, incl. Mt. Bachelor/Deschutes/Central Oregon custom text and $6.95 flat shipping) + BreadcrumbList JSON-LD, local copy (Deschutes River on the high-desert side of the Cascades, Three Sisters and Broken Top, lumber-mill history and Old Mill District smokestacks, Drake Park and Mirror Pond, Pilot Butte cinder cone, Mt. Bachelor ~22 miles west on the Cascade Lakes Scenic Byway, Summit Express to the volcano's summit, dry snow/long season/terrain parks, Virginia Meissner sno-park and Mt. Bachelor Nordic Center, Deschutes Brewery 1988 and the Bend Ale Trail, Smith Rock, Hoodoo and Mt. Hood), designs 3/2/23/21/32/6, links to Sun Valley, Leavenworth, Lake Tahoe, Truckee, Whitefish, Mammoth Lakes.
+- Added to vercel.json rewrites (before /leavenworth), sitemap.xml (lastmod 2026-12-15, after Leavenworth; Leavenworth, Sun Valley and /ski-towns lastmod bumped), new Oregon section on /ski-towns (between New York and Pennsylvania), and linked first in the Sun Valley and Leavenworth "More ski towns" grids.
+- Town picker already had Bend; no index.html/gallery.html changes.
+
 ## Next ideas
-- New town pages: Ketchum, Snowbird (cross-link with Alta), Solitude/Brighton, Teton Village, South Lake Tahoe, Olympic Valley, Bend, Mount Hood, Red River, Sugarbush/Waitsfield, Waterville Valley, Jackson NH (cross-link with Bretton Woods/North Conway), Ellicottville, Camelback/Tannersville, Seven Springs/Champion, Davis WV (Canaan Valley/Timberline), Boone/Banner Elk, Boyne, Lutsen.
+- New town pages: Ketchum, Snowbird (cross-link with Alta), Solitude/Brighton, Teton Village, South Lake Tahoe, Olympic Valley, Mount Hood/Government Camp (cross-link with Bend), Sisters, Red River, Sugarbush/Waitsfield, Waterville Valley, Jackson NH (cross-link with Bretton Woods/North Conway), Ellicottville, Camelback/Tannersville, Seven Springs/Champion, Davis WV (Canaan Valley/Timberline), Boone/Banner Elk, Boyne, Lutsen.
 - State hub pages (/colorado-ski-towns, /vermont-ski-towns, /utah-ski-towns) linking the town pages.
 - Homepage already has OnlineStore schema (done at launch); could add Product/Offer schema on product landing pages later.
 - products.html meta/og/twitter descriptions still list tanks; needs owner (file off-limits to the SEO task).
@@ -106,3 +111,4 @@
 - Mid-Atlantic/Southeast cluster now Poconos, Jim Thorpe, Snowshoe; Davis WV, Seven Springs/Champion PA, Wintergreen VA and Boone/Banner Elk NC would round it out and cross-link with Snowshoe.
 - New York now has 3 pages (Lake Placid, Hunter, Windham); Ellicottville, North Creek (Gore) and Saranac Lake would build out the state. Lake Placid page local copy could be expanded too.
 - New Hampshire now has 4 pages (North Conway, Bretton Woods, Lincoln, Franconia); Waterville Valley and Jackson (cross-link with North Conway/Bretton Woods) would complete the White Mountains cluster. Original North Conway page local copy could be expanded.
+- Pacific Northwest now Leavenworth (WA) and Bend (OR); Government Camp/Mount Hood, Crystal Mountain, Snoqualmie Pass and Mount Baker would build it out. Recent runs were NH-heavy; keep spreading across states (Idaho Ketchum/McCall, Wyoming Teton Village, Utah Snowbird).
