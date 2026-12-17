@@ -132,6 +132,10 @@
       "destination": "/bend/index.html"
     },
     {
+      "source": "/mount-hood",
+      "destination": "/mount-hood/index.html"
+    },
+    {
       "source": "/leavenworth",
       "destination": "/leavenworth/index.html"
     },
