@@ -100,6 +100,11 @@
 - Added to vercel.json rewrites (after /bend), sitemap.xml (lastmod 2026-12-17, after Bend; Bend and /ski-towns lastmod bumped), /ski-towns Oregon grid (after Bend), and linked first in the Bend and second in the Leavenworth "More ski towns" grids.
 - Town picker already had Mount Hood (and Government Camp); no index.html/gallery.html changes.
 
+## 2026-12-22 — Red River town page (second New Mexico page)
+- New page /red-river (red-river/index.html), built from the mount-hood template: title "Red River Shirts, Hoodies & Custom Red River NM Ski Apparel", meta description (mentions Red River Ski Area, the Enchanted Circle and Wheeler Peak), canonical, og tags, FAQPage (5 Qs, incl. Red River Ski Area/Angel Fire/Enchanted Circle custom text and $6.95 flat shipping) + BreadcrumbList JSON-LD, local copy (Taos County valley in the Sangre de Cristos, 1800s gold-mining town turned family resort popular with Texas/Oklahoma skiers, mile-long Main Street, ski runs ending in town, ski area opened Dec 1959 by Stokes and Billie Bolton with lift towers from surplus oil-derrick steel, wide groomers and Mineshaft, 10,350 ft summit, 84-mile Enchanted Circle around Wheeler Peak 13,161 ft via Questa/Eagle Nest/Angel Fire/Taos, Enchanted Forest XC ~30 km and moonlight tours, Taos Ski Valley/Angel Fire nearby, Mardi Gras in the Mountains with Loup-garu burning), designs 2/3/8/14/23/32, links to Taos, Durango, Telluride, Crested Butte, Winter Park, Breckenridge.
+- Added to vercel.json rewrites (after /taos), sitemap.xml (lastmod 2026-12-22, after Taos; Taos and /ski-towns lastmod bumped), /ski-towns New Mexico grid (after Taos), and linked first in the Taos "More ski towns" grid.
+- Town picker already had Red River; no index.html/gallery.html changes.
+
 ## Next ideas
 - New town pages: Ketchum, Snowbird (cross-link with Alta), Solitude/Brighton, Teton Village, South Lake Tahoe, Olympic Valley, Sisters, Red River, Sugarbush/Waitsfield, Waterville Valley, Jackson NH (cross-link with Bretton Woods/North Conway), Ellicottville, Camelback/Tannersville, Seven Springs/Champion, Davis WV (Canaan Valley/Timberline), Boone/Banner Elk, Boyne, Lutsen.
 - State hub pages (/colorado-ski-towns, /vermont-ski-towns, /utah-ski-towns) linking the town pages.
@@ -117,3 +122,4 @@
 - New York now has 3 pages (Lake Placid, Hunter, Windham); Ellicottville, North Creek (Gore) and Saranac Lake would build out the state. Lake Placid page local copy could be expanded too.
 - New Hampshire now has 4 pages (North Conway, Bretton Woods, Lincoln, Franconia); Waterville Valley and Jackson (cross-link with North Conway/Bretton Woods) would complete the White Mountains cluster. Original North Conway page local copy could be expanded.
 - Pacific Northwest now Leavenworth (WA), Bend and Mount Hood (OR); Sisters (cross-link Bend/Mount Hood), Crystal Mountain, Snoqualmie Pass and Mount Baker would build it out. Recent runs were NH-heavy; keep spreading across states (Idaho Ketchum/McCall, Wyoming Teton Village, Utah Snowbird).
+- New Mexico now has 2 pages (Taos, Red River); Angel Fire and Taos Ski Valley would complete the Enchanted Circle cluster (cross-link all three). Durango page could link Red River too.
