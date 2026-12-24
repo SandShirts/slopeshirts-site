@@ -128,3 +128,6 @@
 - New Hampshire now has 4 pages (North Conway, Bretton Woods, Lincoln, Franconia); Waterville Valley and Jackson (cross-link with North Conway/Bretton Woods) would complete the White Mountains cluster. Original North Conway page local copy could be expanded.
 - Pacific Northwest now Leavenworth (WA), Bend and Mount Hood (OR); Sisters (cross-link Bend/Mount Hood), Crystal Mountain, Snoqualmie Pass and Mount Baker would build it out. Recent runs were NH-heavy; keep spreading across states (Idaho Ketchum/McCall, Wyoming Teton Village). Utah now has 4 pages (Park City, Deer Valley, Alta, Snowbird); Brighton/Solitude and Eden (Powder Mountain/Snowbasin) would round it out.
 - New Mexico now has 2 pages (Taos, Red River); Angel Fire and Taos Ski Valley would complete the Enchanted Circle cluster (cross-link all three). Durango page could link Red River too.
+
+## 2026-12-24 — Vercel Web Analytics snippet (owner-approved)
+- Enrique asked for visitor tracking on both sites. Added the Vercel Web Analytics snippet (window.va stub + /_vercel/insights/script.js, deferred) just before </head> on every HTML page. No other changes; page logic, checkout and design untouched. Data starts flowing once Web Analytics is enabled in the Vercel project dashboard (owner to do).
