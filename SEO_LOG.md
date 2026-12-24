@@ -105,8 +105,13 @@
 - Added to vercel.json rewrites (after /taos), sitemap.xml (lastmod 2026-12-22, after Taos; Taos and /ski-towns lastmod bumped), /ski-towns New Mexico grid (after Taos), and linked first in the Taos "More ski towns" grid.
 - Town picker already had Red River; no index.html/gallery.html changes.
 
+## 2026-12-24 — Snowbird town page (fourth Utah page)
+- New page /snowbird (snowbird/index.html), built from the alta template: title "Snowbird Shirts, Hoodies & Custom Snowbird UT Ski Apparel", meta description (mentions Little Cottonwood Canyon, Hidden Peak and Mineral Basin), canonical, og tags, FAQPage (5 Qs, incl. Hidden Peak/Mineral Basin/Little Cottonwood/Alta Snowbird custom text and $6.95 flat shipping) + BreadcrumbList JSON-LD, local copy (Little Cottonwood Canyon just below Alta near Salt Lake City, opened December 1971 by Ted Johnson and Dick Bass with the Tram and three Gad Valley chairlifts, Snowbird Center and the Cliff Lodge first wing 1973, Tram to the 11,000-ft summit of Hidden Peak, Peruvian Gulch, Gad Valley, Mineral Basin opened 1999, Peruvian Tunnel 2005 with moving carpet and North America's only ski tunnel, Alta Snowbird ticket, snowboarders welcome), designs 3/2/23/8/24/6 (snowboard-friendly, unlike Alta), links to Alta, Park City, Deer Valley, Jackson Hole, Sun Valley, Big Sky. Facts checked against snowbird.com/history.
+- Added to vercel.json rewrites (after /alta), sitemap.xml (lastmod 2026-12-24, after Alta; Alta, Park City and /ski-towns lastmod bumped), /ski-towns Utah grid (after Alta), and linked first in the Alta and after Alta in the Park City "More ski towns" grids.
+- Town picker already had Snowbird; no index.html/gallery.html changes.
+
 ## Next ideas
-- New town pages: Ketchum, Snowbird (cross-link with Alta), Solitude/Brighton, Teton Village, South Lake Tahoe, Olympic Valley, Sisters, Red River, Sugarbush/Waitsfield, Waterville Valley, Jackson NH (cross-link with Bretton Woods/North Conway), Ellicottville, Camelback/Tannersville, Seven Springs/Champion, Davis WV (Canaan Valley/Timberline), Boone/Banner Elk, Boyne, Lutsen.
+- New town pages: Ketchum, Solitude/Brighton (cross-link with Alta/Snowbird/Park City), Teton Village, South Lake Tahoe, Olympic Valley, Sisters, Sugarbush/Waitsfield, Waterville Valley, Jackson NH (cross-link with Bretton Woods/North Conway), Ellicottville, Camelback/Tannersville, Seven Springs/Champion, Davis WV (Canaan Valley/Timberline), Boone/Banner Elk, Boyne, Lutsen.
 - State hub pages (/colorado-ski-towns, /vermont-ski-towns, /utah-ski-towns) linking the town pages.
 - Homepage already has OnlineStore schema (done at launch); could add Product/Offer schema on product landing pages later.
 - products.html meta/og/twitter descriptions still list tanks; needs owner (file off-limits to the SEO task).
@@ -121,5 +126,5 @@
 - Mid-Atlantic/Southeast cluster now Poconos, Jim Thorpe, Snowshoe; Davis WV, Seven Springs/Champion PA, Wintergreen VA and Boone/Banner Elk NC would round it out and cross-link with Snowshoe.
 - New York now has 3 pages (Lake Placid, Hunter, Windham); Ellicottville, North Creek (Gore) and Saranac Lake would build out the state. Lake Placid page local copy could be expanded too.
 - New Hampshire now has 4 pages (North Conway, Bretton Woods, Lincoln, Franconia); Waterville Valley and Jackson (cross-link with North Conway/Bretton Woods) would complete the White Mountains cluster. Original North Conway page local copy could be expanded.
-- Pacific Northwest now Leavenworth (WA), Bend and Mount Hood (OR); Sisters (cross-link Bend/Mount Hood), Crystal Mountain, Snoqualmie Pass and Mount Baker would build it out. Recent runs were NH-heavy; keep spreading across states (Idaho Ketchum/McCall, Wyoming Teton Village, Utah Snowbird).
+- Pacific Northwest now Leavenworth (WA), Bend and Mount Hood (OR); Sisters (cross-link Bend/Mount Hood), Crystal Mountain, Snoqualmie Pass and Mount Baker would build it out. Recent runs were NH-heavy; keep spreading across states (Idaho Ketchum/McCall, Wyoming Teton Village). Utah now has 4 pages (Park City, Deer Valley, Alta, Snowbird); Brighton/Solitude and Eden (Powder Mountain/Snowbasin) would round it out.
 - New Mexico now has 2 pages (Taos, Red River); Angel Fire and Taos Ski Valley would complete the Enchanted Circle cluster (cross-link all three). Durango page could link Red River too.

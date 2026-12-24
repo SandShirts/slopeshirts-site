@@ -92,6 +92,10 @@
       "destination": "/alta/index.html"
     },
     {
+      "source": "/snowbird",
+      "destination": "/snowbird/index.html"
+    },
+    {
       "source": "/jackson-hole",
       "destination": "/jackson-hole/index.html"
     },
