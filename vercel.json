@@ -204,6 +204,10 @@
       "destination": "/snowshoe/index.html"
     },
     {
+      "source": "/boone",
+      "destination": "/boone/index.html"
+    },
+    {
       "source": "/ski-towns",
       "destination": "/ski-towns/index.html"
     }
