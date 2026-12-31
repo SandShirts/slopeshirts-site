@@ -188,6 +188,10 @@
       "destination": "/windham/index.html"
     },
     {
+      "source": "/ellicottville",
+      "destination": "/ellicottville/index.html"
+    },
+    {
       "source": "/lake-placid",
       "destination": "/lake-placid/index.html"
     },
